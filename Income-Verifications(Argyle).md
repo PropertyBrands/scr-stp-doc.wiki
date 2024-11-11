@@ -39,7 +39,7 @@ The Partner Token route takes a simple JSON object with auth credentials(usernam
 
 ***
 
-### POST : /argyle/init
+### POST : /incomever/init
 **Request**: 
 ```json
 {
