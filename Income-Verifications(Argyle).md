@@ -47,6 +47,7 @@ The Partner Token route takes a simple JSON object with auth credentials(usernam
     "lastName" : "{Applicant Last Name}",
     "email" : "{Applicant Email}",
     "postback_url" : "{Your Postback URL}",
+    "logo_url" : "{url of the png log to use on invitations}",
     "credentials" : {
         "username": "{ClientLocationUN}",
         "password":"{ClientLocationPW}"
