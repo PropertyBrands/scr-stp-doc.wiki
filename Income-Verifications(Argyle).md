@@ -3,7 +3,7 @@ The RIQ Argyle Connector lets api partners fetch a link to Argyle and present to
 
 ### Environment URLs:
 1. sandbox : https://apiqa.residentiq.com
-2. production : https://api.residentiq.com
+
 
 ***
 
