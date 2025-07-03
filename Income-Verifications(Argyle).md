@@ -155,3 +155,12 @@ When submitting a report to RIQ that has an income verification tied to it, The 
          <Text>{externalId}</Text>
     </AdditionalItems>
 ```
+
+# RIQ Income Verification Direct
+API Partners can also let RIQ run the income verification directly to an applicant via email/sms by supplying the income ver flag in their xml request.
+
+```xml
+       <AdditionalItems type="x:income_verification">
+           <Text>true</Text>
+       </AdditionalItems>
+```
