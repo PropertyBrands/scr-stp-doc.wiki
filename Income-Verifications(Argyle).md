@@ -164,3 +164,32 @@ API Partners can also let RIQ run the income verification directly to an applica
     <Text>true/false</Text>
 </AdditionalItems>
 ```
+
+# RIQ Income Embed
+API Accounts can also send a request to create a user and embed the argyle experience in their application via iframe
+
+### POST : /incomever/init/user
+**Request**: 
+```json
+{
+    "firstName" : "{Applicant First Name}",
+    "lastName" : "{Applicant Last Name}",
+    "email" : "{Applicant Email}",
+    "phoneNumber" : "{Applicant Phone}",
+    "credentials" : {
+        "username": "{ClientLocationUN}",
+        "password":"{ClientLocationPW}"
+    }
+}
+```
+
+**Success Response** : 
+```json
+{
+    "success": true,
+    "response": {
+        "externalId": "{Guid : This is how you will identify the record to RIQ moving forward}",
+        "userId": "{Guid : Token to use in your iframe}"
+    }
+}
+```
