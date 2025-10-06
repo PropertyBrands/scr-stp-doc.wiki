@@ -1,8 +1,6 @@
 ## Overview
 
-## THIS IS THE OLD VERSION. I AM UPDATING IT NOW AND WILL TWEAK THIS DOC ACCORDINGLY.. See Dave with Questions
-The RIQ Argyle Connector lets api partners fetch a link to Argyle and present to applicants. The Argyle integration facilitates payroll system sync and employment verification after successful login to the payroll provider by applicants. Once authenticated, API partners can call the /init route to create an invitation in Argyle. Currently RIQ only supports payroll sync via argyle, OCR for bank statements and pay stubs will be added in future iterations.
-
+## 
 ### Environment URLs:
 1. sandbox : https://apiqa.residentiq.com
 
