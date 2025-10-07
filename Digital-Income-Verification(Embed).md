@@ -71,7 +71,7 @@ API Accounts can also send a request to create a user and embed the argyle exper
     },
     "monthlyIncome": {Applicant Supplied Monthly Income},
     "postback_url" : "{Url where you will process updates from RIQ}",
-    "allowDocumentUpload" : {Enable document upload for your applicants income experience},
+    "incomeverDocsEnabled" : {Enable document upload for your applicants income experience},
     "credentials" : {
         "username": "{ClientLocationUN}",
         "password":"{ClientLocationPW}"
