@@ -86,7 +86,8 @@ API Accounts can also send a request to create a user and embed the argyle exper
     "response": {
         "externalId": "{Guid : This is how you will identify the record to RIQ moving forward}",
         "userId": "{Guid : Token to use in your iframe}",
-        "monthlyGross": {double : Initially discovered applicant gross if any}
+        "monthlyGross": {double : Initially discovered applicant gross if any},
+        "incomeAligns" : (true/false) {Initially discovered income is within 5% of the supplied Monthly Income}
     }
 }
 ```
