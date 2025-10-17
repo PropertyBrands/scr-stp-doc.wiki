@@ -4,6 +4,7 @@ After creating a user, partners can leverage the returned user ID in an embed ur
 
 ### Environment URLs:
 1. sandbox : https://apiqa.residentiq.com
+3. sandbox-embed : https://fin-qa.residentiq.com
 
 
 ***
