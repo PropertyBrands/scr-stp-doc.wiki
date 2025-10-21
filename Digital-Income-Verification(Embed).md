@@ -156,6 +156,8 @@ RIQ will post back to the supplied URL with high level information regarding the
         }
 ```
 
+### GET : /incomever/doc/{Doc Guid}
+This route will let you download a copy of any document using the unique document guid sent in postbacks.
 
 ## Report Submission
 When submitting a report to RIQ that has an income verification tied to it, The supplied ExternalId can be sent as an Additional Item
