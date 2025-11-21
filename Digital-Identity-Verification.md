@@ -19,12 +19,12 @@ Authentication is supported for partner tokens via bearer token. Bearer tokens a
 **Request**: 
 ```json
 {
-  "firstName": "{applicant first name}",
-  "lastName": "{applicant last name}",
+  "first_name": "{applicant first name}",
+  "last_name": "{applicant last name}",
   "email": "{applicant email}",
   "telephone": "{applicant cell phone}",
   "product":"{product Ids will be supplied by support}",
-  "postbackUrl" : "{endpoint where you will receive updates about verifications}"
+  "postback_url" : "{endpoint where you will receive updates about verifications}"
 }
 ```
 
