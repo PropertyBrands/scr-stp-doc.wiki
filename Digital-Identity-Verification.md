@@ -24,7 +24,8 @@ Authentication is supported for partner tokens via bearer token. Bearer tokens a
   "email": "{applicant email}",
   "telephone": "{applicant cell phone}",
   "product":"{product Ids will be supplied by support}",
-  "postback_url" : "{endpoint where you will receive updates about verifications}"
+  "postback_url" : "{endpoint where you will receive updates about verifications}",
+  "metadata":{object that we will pass back to you with provided info}
 }
 ```
 
