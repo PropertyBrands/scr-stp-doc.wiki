@@ -3,7 +3,7 @@
 After creating a user, partners can leverage the returned user ID in an embed url that can be iframed into their OLA. Please contact david B with any questions.
 
 ### Environment URLs:
-1. sandbox : https://apiqa.residentiq.com
+1. sandbox : https://apiqa.residentiq.com/api
 3. sandbox-embed : https://fin-qa.residentiq.com
 
 
